@@ -1,5 +1,4 @@
-# How To Use :
-## Import :
+# Import :
 The UBTweening System is for moment only usable through scripts.
 
 Before doing anything, you need to get the `UnBocal.Tweening` namespace.
@@ -10,7 +9,7 @@ using UnBocal.Tweening;
 ***
 <br>
 
-## Method General Structure :
+# Method General Structure :
 Each interpolation method is static and can be called from the UBTween class.
 
 Here is an exemple of a translation from the current position to a target position :
@@ -26,10 +25,10 @@ UBTween.Position(transform, targetPosition, 1f);
 <br>
 
 
-## Controls :
+# Controls :
 To control the behavior of an interpolation you can use the controls method at the end of the instruction such as :
 
-### `SetDelay(float duration)` :
+## `SetDelay(float duration)` :
 To add a delay before the execution of the interpolation.
 ``` cs
 // Start Interpolate After delay seconds
@@ -40,7 +39,7 @@ UBTween.Position(transform, targetPosition, 1f)
 <br>
 
 
-### `SetEase(EaseType ease)` :
+## `SetEase(EaseType ease)` :
 To ease the interpolation and give it a little style. :]
 ``` cs
 // Ease The Interpolation
@@ -51,7 +50,7 @@ UBTween.Position(transform, targetPosition, 1f)
 
 
 
-### `SetCurve(AnimationCurve curve)`
+## `SetCurve(AnimationCurve curve)`
 To ease the interpolation following a curve.
 ``` cs
 // Ease The Interpolation Based On A Curve
@@ -60,7 +59,7 @@ UBTween.Position(transform, targetPosition, 1f)
 ```
 <br>
 
-### `SetLoop()` 
+## `SetLoop()` 
 To loop the interpolation.
 ``` cs
 // Every 
@@ -69,21 +68,21 @@ UBTween.Position(transform, targetPosition, 1f)
 ```
 <br>
 
-### And you can combine them !
+## And you can combine them !
 ``` cs
 // Start Interpolate After delay seconds
 UBTween.Position(transform, targetPosition, 1f)
     .SetDelay(1f)
     .SetEase(EaseType.InOutExpo)
 ```
-<br><br>
 
 ***
+<br>
 
-## Callbacks :
+# Callbacks :
 You have three callbacks possible :
 
-### `OnStart(UnityAction method)`
+## `OnStart(UnityAction method)` :
 Will be called when the interpolation starts (After the delay).
 ``` cs
 UBTween.Position(transform, targetPosition, 1f)
@@ -91,7 +90,7 @@ UBTween.Position(transform, targetPosition, 1f)
 ```
 <br>
 
-### `OnLoop(UnityAction method)`
+## `OnLoop(UnityAction method)` :
 Will be called at the end of every loop.
 ``` cs
 UBTween.Position(transform, targetPosition, 1f)
@@ -100,7 +99,7 @@ UBTween.Position(transform, targetPosition, 1f)
 ```
 <br>
 
-### `OnFinished(UnityAction method)`
+## `OnFinished(UnityAction method)` : 
 Will be called when the interpolation stops.
 ``` cs
 UBTween.Position(transform, targetPosition, 1f)
