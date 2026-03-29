@@ -14,11 +14,11 @@ Each interpolation method is static and can be called from the UBTween class.
 
 Here is an exemple of a translation from the current position to a target position :
 ``` cs
-// Interpolate The Transform Position From Current Position To Target Position In 1 Second
-UBTween.Position(transform, transform.position, targetPosition, 1f);
+// Interpolate The Transform Position From Current Position To The Target Position In 1 Second
+UBTween.Position(transform, transform.position, Vector3.up, 1f);
 
 // An Other Way Of  Doing The Same Action
-UBTween.Position(transform, targetPosition, 1f);
+UBTween.Position(transform, Vector3.up, 1f);
 ```
 
 ***
@@ -32,7 +32,7 @@ To control the behavior of an interpolation you can use the controls method at t
 To add a delay before the execution of the interpolation.
 ``` cs
 // Start Interpolate After delay seconds
-UBTween.Position(transform, targetPosition, 1f)
+UBTween.Position(transform, Vector3.up, 1f)
     .SetDelay(1f);
 ```
 > *Note that for the moment, the start position will be the position of the transform at the moment where the method is called.*
@@ -43,7 +43,7 @@ UBTween.Position(transform, targetPosition, 1f)
 To ease the interpolation and give it a little style. :]
 ``` cs
 // Ease The Interpolation
-UBTween.Position(transform, targetPosition, 1f)
+UBTween.Position(transform, Vector3.up, 1f)
     .SetEase(EaseType.InOutExpo);
 ```
 <br>
@@ -54,7 +54,7 @@ UBTween.Position(transform, targetPosition, 1f)
 To ease the interpolation following a curve.
 ``` cs
 // Ease The Interpolation Based On A Curve
-UBTween.Position(transform, targetPosition, 1f)
+UBTween.Position(transform, Vector3.up, 1f)
     .SetCurve(curve);
 ```
 <br>
@@ -71,7 +71,7 @@ UBTween.Position(transform, targetPosition, 1f)
 ## And you can combine them !
 ``` cs
 // Start Interpolate After delay seconds
-UBTween.Position(transform, targetPosition, 1f)
+UBTween.Position(transform, Vector3.up, 1f)
     .SetDelay(1f)
     .SetEase(EaseType.InOutExpo)
 ```
@@ -85,7 +85,7 @@ You have three callbacks possible :
 ## `OnStart(UnityAction method)` :
 Will be called when the interpolation starts (After the delay).
 ``` cs
-UBTween.Position(transform, targetPosition, 1f)
+UBTween.Position(transform, Vector3.up, 1f)
     .OnStart(method);
 ```
 <br>
@@ -93,7 +93,7 @@ UBTween.Position(transform, targetPosition, 1f)
 ## `OnLoop(UnityAction method)` :
 Will be called at the end of every loop.
 ``` cs
-UBTween.Position(transform, targetPosition, 1f)
+UBTween.Position(transform, Vector3.up, 1f)
     .SetLoop()
     .OnLoop(method);
 ```
@@ -102,7 +102,7 @@ UBTween.Position(transform, targetPosition, 1f)
 ## `OnFinished(UnityAction method)` : 
 Will be called when the interpolation stops.
 ``` cs
-UBTween.Position(transform, targetPosition, 1f)
+UBTween.Position(transform, Vector3.up, 1f)
     .OnFinished(method);
 ```
 <br>
