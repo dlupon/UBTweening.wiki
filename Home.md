@@ -1,8 +1,5 @@
-
-
 # UnBocal Tweening System v1.0
 Made by **UnBocal** - **LUPON Dylan**
-
 
 **Unity 2022.3.62f2 or greater**
 
