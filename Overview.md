@@ -5,8 +5,6 @@ Made by **UnBocal** - **LUPON Dylan**
 
 *Small tweening system made for Unity inspired by [**DoTween**](https://dotween.demigiant.com/documentation.php)* and the [**Ama Motion Automatiser**](https://github.com/TasDeNeige/AmaMotionAutomatiser).
 
-# Overview :
-
 ## Introduction :
  - What Is It ?
  - Compatibility & Installation
