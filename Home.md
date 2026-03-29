@@ -8,10 +8,10 @@ Made by **UnBocal** - **LUPON Dylan**
 
 *Small tweening system made for Unity inspired by [**DoTween**](https://dotween.demigiant.com/documentation.php)* and the [**Ama Motion Automatiser**](https://github.com/TasDeNeige/AmaMotionAutomatiser).
 
-## [Introduction :](https://github.com/dlupon/UBTweening/wiki/Introduction)
- - [What Is It](https://github.com/dlupon/UBTweening/wiki/Introduction#what-is-it)
- - [Compatibility & Installation](https://github.com/dlupon/UBTweening/wiki/Introduction#compatibility--installation)
- - [How To Use](https://github.com/dlupon/UBTweening/wiki/Introduction#how-to-use)
+## Introduction :
+ - [What Is It](https://github.com/dlupon/UBTweening/wiki/What-Is-It)
+ - [Compatibility & Installation](https://github.com/dlupon/UBTweening/wiki/Compatibility-&-Installation)
+ - [How To Use](https://github.com/dlupon/UBTweening/wiki/How-To-Use)
 
 ## In Depth :
  - Position
