@@ -1,6 +1,6 @@
 # UnBocal Tweening System v1.0
 
-<img width="1177" height="228" alt="Logo" src="https://github.com/user-attachments/assets/10c55856-e6e1-4a6a-8a36-79e8282113ec" />
+<img alt="UBTweening Logo" src="https://github.com/user-attachments/assets/10c55856-e6e1-4a6a-8a36-79e8282113ec" />
 
 Made by **UnBocal** - **LUPON Dylan**
 
