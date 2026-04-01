@@ -1,9 +1,9 @@
-![Position](https://github.com/user-attachments/assets/3462cc73-becb-402d-97fc-049a1548f53a)
+![Position](https://github.com/user-attachments/assets/f5c45999-fa11-49e5-a842-812702f93520)
 
 `UBTween.Position` interpolates the position of an object.
 
-### Supported Objects:
-| Component  | Value changed (Ref Global) | Value changed (Ref Local)|
+# Supported Objects:
+| Target  | Value changed (Ref Global) | Value changed (Ref Local)|
 | ------------- | ------------- | ------------- |
 | `Transform`  | `Transform.position`  | `Transform.localPosition`  |
 | `RectTransform`  | `RectTransform.position` | `RectTransform.localPosition`  |
@@ -11,28 +11,74 @@
 ***
 <br>
 
-## [1] Use Current Position As Start :
-If the need is just to interpolate the current transform position to a new one the default Position method will do the job.
+# Use Current Position As Start :
 ``` cs
 UBTween.Position(
     transform,                  // Target Object
     new Vector3(0f, 1f, 0f),    // End Position
     1f);                        // Duration
 ```
-![PositionCurrentToUp](https://github.com/user-attachments/assets/32c82e40-9866-4958-a586-c5d5509a6fdc)
+![PositionCurrentToUp](https://github.com/user-attachments/assets/83dbe49d-2f0f-4c2c-b465-0a8553fed969)
 
-## [2] Specify Start Position :
+***
+<br>
 
-
-Code to recreate the gif :
+# Specify Start Position :
 ``` cs
-private void Start()
-{
-    UBTween.Position(transform, Vector3.up, 1)
-        .SetEase(EaseType.OutExpo);
+UBTween.Position(
+    transform,                  // Target Object
+    new Vector3(-1f, .5f, 0f),  // Start Position
+    new Vector3(1f, .5f, 0f),   // End Position
+    1f);                        // Duration
+```
+![PositionLeftToRight](https://github.com/user-attachments/assets/62916863-8ef3-4df0-8cdf-28395ede546d)
 
-    UBTween.Position(transform, Vector3.up, Vector3.zero, 1)
-        .SetDelay(1f)
-        .SetEase(EaseType.OutBounce).OnFinished(Start);
-}
+
+***
+<br>
+
+# Referencial:
+It's possible to whether translate the local position or the global position by using the `Ref` Enum.
+
+| Target | Value changed (Ref Global) | Value changed (Ref Local)|
+| ------------- | ------------- | ------------- |
+| `Transform`  | `Transform.position`  | `Transform.localPosition`  |
+| `RectTransform`  | `RectTransform.position` | `RectTransform.localPosition`  |
+
+### From Current
+``` cs
+UBTween.Position(
+    transform,                  // Target Object
+    new Vector3(0f, 1f, 0f),    // End Position
+    1f,                         // Duration
+    Ref.Global);                // Ref
+```
+
+### From Specific Start
+``` cs
+UBTween.Position(
+    transform,                  // Target Object
+    new Vector3(-1f, .5f, 0f),  // Start Position
+    new Vector3(1f, .5f, 0f),   // End Position
+    1f,                         // Duration
+    Ref.Local);                 // Referencial
+```
+
+
+***
+<br>
+
+# Gif Code :
+``` cs
+UBTween.Sequence sequence = new UBTween.Sequence()
+{
+    // Going Up
+    UBTween.Position(transform, Vector3.zero, Vector3.up, duration, Ref.Local) // Going Up
+        .SetEase(EaseType.OutExpo),
+
+    // Going Down
+    UBTween.Position(transform, Vector3.up, Vector3.zero, duration, Ref.Local) // Going Down
+        .SetDelay(duration)
+        .SetEase(EaseType.OutBounce),
+}.Start().SetLoop();
 ```
