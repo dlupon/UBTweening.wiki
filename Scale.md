@@ -61,13 +61,11 @@ UBTween.Scale(
 ``` cs
 UBTween.Sequence sequence = new UBTween.Sequence()
 {
-    // Going Up
-    UBTween.Position(transform, Vector3.zero, Vector3.up, duration, Ref.Local) // Going Up
+    UBTween.Scale(transform, scale, 1)
         .SetEase(EaseType.OutExpo),
 
-    // Going Down
-    UBTween.Position(transform, Vector3.up, Vector3.zero, duration, Ref.Local) // Going Down
-        .SetDelay(duration)
-        .SetEase(EaseType.OutBounce),
-}.Start().SetLoop();
+    UBTween.Scale(transform, scale, Vector3.one, 1)
+        .SetEase(EaseType.OutElastic)
+        .SetDelay(1f)
+}.SetLoop().Start();   
 ```
