@@ -9,7 +9,7 @@
 ## In Depth :
  - [Position](https://github.com/dlupon/UBTweening/wiki/Position)
  - Rotation
- - Scale
+ - [Scale](https://github.com/dlupon/UBTweening/wiki/Scale)
  - Text
  - Color
  - Float
