@@ -59,6 +59,15 @@ UBTween.Rotation(
 
 # ExactRotation :
 
+```
+UBTween.ExactRotation(
+    transform,              // Target Object
+    transform.rotation,     // Start Rotation
+    360f,                   // Angle
+    Vector3.up,             // Axis
+    1f);                    // Duration
+```
+
 ```cs
 UBTween.ExactRotation(
     transform,      // Target Object
