@@ -7,19 +7,19 @@
 <br>
 
 ## In Depth :
- - [Position](https://github.com/dlupon/UBTweening/wiki/Position)
- - Rotation
- - [Scale](https://github.com/dlupon/UBTweening/wiki/Scale)
- - Text
- - Color
- - Float
- - Int
- - Vector3
- - Vector 2
- - Quaternion
- - Timer
+ - [[Position]]
+ - [[Rotation]]
+ - [[Scale]]
+ - [[Whrite]]
+ - [[Color]]
+ - [[Float]]
+ - [[Int]]
+ - [[Vector3]]
+ - [[Vector2]]
+ - [[Quaternion]]
+ - [[Timer]]
 ## Specifications :
- - Set Ease
- - Set Curve
- - Set Delay
- - Set Loop
+ - [[Set Ease]]
+ - [[Set Curve]]
+ - [[Set Delay]]
+ - [[Set Loop]]
