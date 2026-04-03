@@ -34,7 +34,7 @@ using UnBocal.Tweening;
 ## Method General Structure :
 Each interpolation method is static and can be called from the UBTween class.
 
-Here is an exemple of a translation from the current position to a target position :
+Here is an exemple of a tween interpolating the [[Position]] :
 ``` cs
 // Interpolate The Transform Position From Current Position To The Target Position In 1 Second
 UBTween.Position(transform, transform.position, Vector3.up, 1f);
@@ -50,7 +50,7 @@ UBTween.Position(transform, Vector3.up, 1f);
 ## Controls :
 To control the behavior of an interpolation you can use the controls method at the end of the instruction such as :
 
-### `SetDelay(float duration)` :
+### [[SetDelay]]`(float duration)` :
 To add a delay before the execution of the interpolation.
 ``` cs
 // Start Interpolate After delay seconds
@@ -61,7 +61,7 @@ UBTween.Position(transform, Vector3.up, 1f)
 <br>
 
 
-### `SetEase(EaseType ease)` :
+### [[SetEase]]`(EaseType ease)` :
 To ease the interpolation and give it a little style. :]
 ``` cs
 // Ease The Interpolation
@@ -72,7 +72,7 @@ UBTween.Position(transform, Vector3.up, 1f)
 
 
 
-### `SetCurve(AnimationCurve curve)`
+### [[SetCurve]]`(AnimationCurve curve)`
 To ease the interpolation following a curve.
 ``` cs
 // Ease The Interpolation Based On A Curve
@@ -81,7 +81,7 @@ UBTween.Position(transform, Vector3.up, 1f)
 ```
 <br>
 
-### `SetLoop()` 
+### [[SetLoop]]`()` 
 To loop the interpolation.
 ``` cs
 // Every 
@@ -104,7 +104,7 @@ UBTween.Position(transform, Vector3.up, 1f)
 ## Callbacks :
 You have three callbacks possible :
 
-### `OnStart(UnityAction method)` :
+### [[OnStart]]`(UnityAction method)` :
 Will be called when the interpolation starts (After the delay).
 ``` cs
 UBTween.Position(transform, Vector3.up, 1f)
@@ -112,7 +112,7 @@ UBTween.Position(transform, Vector3.up, 1f)
 ```
 <br>
 
-### `OnLoop(UnityAction method)` :
+### [[OnLoop]]`(UnityAction method)` :
 Will be called at the end of every loop.
 ``` cs
 UBTween.Position(transform, Vector3.up, 1f)
@@ -121,7 +121,7 @@ UBTween.Position(transform, Vector3.up, 1f)
 ```
 <br>
 
-### `OnFinished(UnityAction method)` : 
+### [[OnFinished]]`(UnityAction method)` : 
 Will be called when the interpolation stops.
 ``` cs
 UBTween.Position(transform, Vector3.up, 1f)
