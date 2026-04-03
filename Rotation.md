@@ -1,7 +1,8 @@
 ![Rotation](https://github.com/user-attachments/assets/560e9f1a-e785-49c3-9fad-7555316c2296)
 
-
-`UBTween.Rotation` interpolates the rotation of an object.
+There is two ways to interpolate the rotation of a transform :
+- `UBTween`.[Rotation](https://github.com/dlupon/UBTweening/wiki/Rotation#Rotation) will take the shorstest path to the target Rotation. It's not possible to make roation of more than 180d.
+- `UBTween`.[ExactRotation](https://github.com/dlupon/UBTweening/wiki/Rotation#ExactRotation) will be able to make rotation of more than 180d.
 
 # Supported Objects:
 | Target  | Value changed (Ref Global) | Value changed (Ref Local)|
@@ -12,7 +13,9 @@
 ***
 <br>
 
-# Use Current Rotation As Start :
+# Rotation
+
+## Use Current Rotation As Start :
 ``` cs
 UBTween.Rotation(
     transform,                                  // Target Object
@@ -34,7 +37,7 @@ UBTween.Rotation(
 
 <br>
 
-# Specify Start Rotation :
+## Specify Start Rotation :
 ```cs
 UBTween.Rotation(
     transform,                                      // Target Object
@@ -56,6 +59,13 @@ UBTween.Rotation(
 
 # ExactRotation :
 
+```cs
+UBTween.ExactRotation(
+    transform,      // Target Object
+    360f,           // Angle
+    Vector3.up,     // Axis
+    1f);            // Duration
+```
 
 ***
 <br>
