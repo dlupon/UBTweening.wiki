@@ -1,10 +1,7 @@
+## [[Home]]
 
-# [[Home]]
-
-***
-<br>
-
-## In Depth :
+# Tweens :
+## Interpolations :
  - [[Position]]
  - [[Rotation]]
  - [[Scale]]
@@ -17,8 +14,17 @@
  - [[Quaternion]]
  - [[Timer]]
 
-## Controls:
- - [[Set Ease]]
- - [[Set Curve]]
- - [[Set Delay]]
- - [[Set Loop]]
+## Controls :
+ - [[SetEase]]
+ - [[SetCurve]]
+ - [[SetDelay]]
+ - [[SetLoop]]
+
+## Events :
+ - [[OnStart]]
+ - [[OnLoop]]
+ - [[OnFinished]]
+
+# Sequence :
+ - [[initialize Sequence]]
+ - [[Loop Sequence]]
