@@ -1,7 +1,5 @@
-## Introduction :
- - [[Home]]
- - [[Compatibility & Installation]]
- - [[How To Use]]
+
+# [[Home]]
 
 ***
 <br>
@@ -18,7 +16,8 @@
  - [[Vector2]]
  - [[Quaternion]]
  - [[Timer]]
-## Specifications :
+
+## Controls:
  - [[Set Ease]]
  - [[Set Curve]]
  - [[Set Delay]]
