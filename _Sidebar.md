@@ -1,6 +1,6 @@
 # [[Home]]
 
-> # Tweens :
+# Tweens :
 > ## Interpolations :
 > > - [[Position]]
 > > - [[Rotation]]
@@ -27,6 +27,6 @@
 
 ***
 
-> # Sequence :
-> >  - [[initialize Sequence]]
-> >  - [[Loop Sequence]]
+# Sequence :
+>  - [[initialize Sequence]]
+>  - [[Loop Sequence]]
