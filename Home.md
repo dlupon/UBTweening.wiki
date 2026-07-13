@@ -6,7 +6,7 @@
 
 Made by **UnBocal** - **LUPON Dylan**
 
-**Unity 2022.3.62f2 or greater**
+**Unity 2022.3.62f2 or greater.**
 
 *Small tweening system made for Unity inspired by [**DoTween**](https://dotween.demigiant.com/documentation.php)* and the [**Ama Motion Automatiser**](https://github.com/TasDeNeige/AmaMotionAutomatiser).
 
