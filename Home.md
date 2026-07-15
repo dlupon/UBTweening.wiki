@@ -2,7 +2,6 @@
 <img alt="UBTweening" src="https://github.com/user-attachments/assets/db7a3a4a-d8d3-426e-8118-e35c951a3f93" />
 
 # UnBocal Tweening System ![Static Badge](https://img.shields.io/badge/version-1.0.0-blue) 
-[See On Github](https://github.com/dlupon/UBTweening){: .btn .btn-purple }
 
 Made by **UnBocal** - **LUPON Dylan**
 
